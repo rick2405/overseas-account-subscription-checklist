@@ -1,9 +1,10 @@
 # Overseas Account & AI Subscription Troubleshooting Checklist (2026)
 
-> A practical, vendor-neutral checklist for developers and cross-border operators dealing with App Store region separation, AI subscription billing declines, local 2FA/TOTP code generation, BitBrowser Cookie formatting, and SMS verification debugging.
+> A practical, vendor-neutral checklist for developers and cross-border operators dealing with App Store region separation, US tax-free billing formats, AI subscription billing declines, local 2FA/TOTP code generation, BitBrowser Cookie formatting, and SMS verification debugging.
 
 ## 1. Free Browser-Only Utilities (100% Local, Zero Server Upload)
 All utilities below execute locally inside your browser using standard JavaScript / Web Crypto APIs so credentials never leave your device:
+- **US Tax-Free State Address Generator (OR / DE / MT / NH / AK ZIP & Billing Format)**: https://xiaozhan.uk/tools/us-tax-free-address
 - **Online 2FA / TOTP Code Generator (Single & Batch Base32 / `otpauth://`)**: https://xiaozhan.uk/tools/2fa-generator
 - **Batch Account & Credential Formatter (Split, Deduplicate, CSV/JSON)**: https://xiaozhan.uk/tools/account-formatter
 - **BitBrowser Cookie JSON Converter (`----` / semicolon cookies)**: https://xiaozhan.uk/Convert-ck.html
@@ -14,22 +15,23 @@ Never sign into a secondary region Apple ID inside **System Settings -> iCloud**
 2. Open the **App Store** app, tap the top-right avatar, scroll down to **Sign Out**, and sign in with your region-specific App Store ID.
 3. For aged accounts with security questions, choose **Other Options -> Do Not Upgrade** if prompted for 2FA.
 4. Full side-by-side checklists:
-   - US Apple ID Standard vs Aged (EN): https://xiaozhan.uk/en/guides/us-apple-id-account-comparison
-   - Apple ID 独享 vs 老号对照 (中文): https://xiaozhan.uk/guides/apple-id-comparison
-   - 土区 / 日区 / 韩区 Apple ID 区别与防锁 (中文): https://xiaozhan.uk/guides/turkey-japan-apple-id-guide
+   - US Apple ID Aged vs Tax-Free (EN): https://xiaozhan.uk/en/guides/us-apple-id-account-comparison
+   - 美区/台湾/日/港/韩等 16 国 Apple ID 选购与老号对照 (中文): https://xiaozhan.uk/guides/apple-id-comparison
+   - 土区 / 日区 / 台湾 / 韩区 Apple ID 区别与防锁 (中文): https://xiaozhan.uk/guides/turkey-japan-apple-id-guide
 
-## 3. AI Subscription Payment Declined Checklist (ChatGPT / Claude / Cursor / Gemini)
+## 3. AI Subscription Payment Declined Checklist (ChatGPT / Claude / Gemini)
 Before retrying a declined subscription card:
 - Verify the service's current **Supported Regions** list before testing payment methods.
 - Distinguish an **explicit decline** from a **pending authorization** in your bank statement.
 - Avoid repeated rapid card retries across unstable network exits, which increases anti-fraud triggers.
 - Detailed checklists:
   - Subscription Payment Declined (EN): https://xiaozhan.uk/en/guides/subscription-payment-declined
-  - ChatGPT Plus / Claude Pro / Cursor / Gemini 方案对照 (中文): https://xiaozhan.uk/guides/cursor-gemini-grok-guide
+  - ChatGPT Plus / Claude Pro / Gemini 订阅方案对照 (中文): https://xiaozhan.uk/guides/cursor-gemini-grok-guide
 
 ## 4. 2FA / TOTP, Telegram, TikTok & SMS Verification Hygiene
 - **2FA / TOTP Setup & Clock Drift Fix (EN)**: https://xiaozhan.uk/en/guides/2fa-totp-setup-guide
 - **Telegram & TikTok Account Hygiene Checklist (EN)**: https://xiaozhan.uk/en/guides/telegram-tiktok-account-hygiene
+- **Telegram 老号、Premium 官方会员与 Stars 星星指南 (中文)**: https://xiaozhan.uk/guides/telegram-account-guide
 - **Canadian & North America (+1) SMS Verification Guide (EN)**: https://xiaozhan.uk/en/guides/canadian-sms-number-expiry
 - **X (Twitter) 远古老号与 2FA 登录指南 (中文)**: https://xiaozhan.uk/guides/x-twitter-account-guide
 
