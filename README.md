@@ -8,6 +8,10 @@ All utilities below execute locally inside your browser using standard JavaScrip
 - **Online 2FA / TOTP Code Generator (Single & Batch Base32 / `otpauth://`)**: https://xiaozhan.uk/tools/2fa-generator
 - **Batch Account & Credential Formatter (Split, Deduplicate, CSV/JSON)**: https://xiaozhan.uk/tools/account-formatter
 - **BitBrowser Cookie JSON Converter (`----` / semicolon cookies)**: https://xiaozhan.uk/Convert-ck.html
+- **Universal Cookie Format Converter (Header / Netscape / JSON + `auth_token` Extractor)**: https://xiaozhan.uk/tools/cookie-converter
+- **International Dialing & North America (+1) Area Code Lookup (US Tax-Free State Detector)**: https://xiaozhan.uk/tools/country-code-lookup
+- **Cross-Region Subscription & Telegram Stars Cost Calculator (USD/TRY/JPY/TWD)**: https://xiaozhan.uk/tools/subscription-cost-calculator
+- **Strong Password & Apple ID Security Q&A Local Generator (Web Crypto)**: https://xiaozhan.uk/tools/password-security-qa
 
 ## 2. Apple ID Region Separation (Prevent Device Lockouts)
 Never sign into a secondary region Apple ID inside **System Settings -> iCloud**.
