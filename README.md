@@ -7,7 +7,15 @@ All utilities below execute locally inside your browser using standard JavaScrip
 - **US Tax-Free State Address Generator (OR / DE / MT / NH / AK ZIP & Billing Format)**: https://xiaozhan.uk/tools/us-tax-free-address
 - **Online 2FA / TOTP Code Generator (Single & Batch Base32 / `otpauth://`)**: https://xiaozhan.uk/tools/2fa-generator
 - **Batch Account & Credential Formatter (Split, Deduplicate, CSV/JSON)**: https://xiaozhan.uk/tools/account-formatter
-- **BitBrowser Cookie JSON Converter (`----` / semicolon cookies)**: https://xiaozhan.uk/Convert-ck.html
+- **BitBrowser Cookie JSON Converter (`## 5. No-Login Social Data Radar (8 Platforms CSV Export & Watermark-Free Media)
+Avoid browser extensions that risk suspending your personal social accounts. Export deduplicated, Windows Excel-safe (UTF-8 BOM) CSV tables across **Xiaohongshu, TikTok, Douyin, X (Twitter), Instagram, YouTube, and WeChat** with zero login:
+- **Online Tool (Xiaozhan Social Data Radar)**: https://xiaozhan.uk/data/
+- **English Guide — Export X Followers & TikTok Comments to CSV Without Login**: https://xiaozhan.uk/en/guides/export-x-followers-tiktok-comments-no-login
+- **小红书评论区导出 Excel 与免登录爆款采集教程 (中文)**: https://xiaozhan.uk/guides/xiaohongshu-comment-leads-export
+- **抖音 / TikTok 评论导出 CSV 与无水印视频解析指南 (中文)**: https://xiaozhan.uk/guides/douyin-tiktok-comment-watermark-guide
+- **X (Twitter) 粉丝列表与关键词免登录导出指南 (中文)**: https://xiaozhan.uk/guides/x-twitter-followers-export-guide
+
+----` / semicolon cookies)**: https://xiaozhan.uk/Convert-ck.html
 - **Universal Cookie Format Converter (Header / Netscape / JSON + `auth_token` Extractor)**: https://xiaozhan.uk/tools/cookie-converter
 - **International Dialing & North America (+1) Area Code Lookup (US Tax-Free State Detector)**: https://xiaozhan.uk/tools/country-code-lookup
 - **Cross-Region Subscription & Telegram Stars Cost Calculator (USD/TRY/JPY/TWD)**: https://xiaozhan.uk/tools/subscription-cost-calculator
