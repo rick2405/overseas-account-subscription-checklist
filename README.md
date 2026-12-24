@@ -15,6 +15,11 @@ Avoid browser extensions that risk suspending your personal social accounts. Exp
 - **抖音 / TikTok 评论导出 CSV 与无水印视频解析指南 (中文)**: https://xiaozhan.uk/guides/douyin-tiktok-comment-watermark-guide
 - **X (Twitter) 粉丝列表与关键词免登录导出指南 (中文)**: https://xiaozhan.uk/guides/x-twitter-followers-export-guide
 
+## 6. 日本語ガイド (Japanese Checklists — Store UI Supports Japanese)
+- **米国・海外 Apple ID の選び方と iCloud ロック防止手順 (JA)**: https://xiaozhan.uk/ja/guides/us-apple-id-guide
+- **ログイン不要で X フォロワー・TikTok・小紅書コメントを CSV 出力 (JA)**: https://xiaozhan.uk/ja/guides/social-data-export-no-login
+- **ブラウザ完結・無料 2FA / TOTP 認証コード生成ツールとログイン手順 (JA)**: https://xiaozhan.uk/ja/guides/2fa-totp-browser-guide
+
 ----` / semicolon cookies)**: https://xiaozhan.uk/Convert-ck.html
 - **Universal Cookie Format Converter (Header / Netscape / JSON + `auth_token` Extractor)**: https://xiaozhan.uk/tools/cookie-converter
 - **International Dialing & North America (+1) Area Code Lookup (US Tax-Free State Detector)**: https://xiaozhan.uk/tools/country-code-lookup
