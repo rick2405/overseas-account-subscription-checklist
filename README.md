@@ -10,6 +10,8 @@ All utilities below execute locally inside your browser using standard JavaScrip
 - **BitBrowser Cookie JSON Converter (`## 5. No-Login Social Data Radar (8 Platforms CSV Export & Watermark-Free Media)
 Avoid browser extensions that risk suspending your personal social accounts. Export deduplicated, Windows Excel-safe (UTF-8 BOM) CSV tables across **Xiaohongshu, TikTok, Douyin, X (Twitter), Instagram, YouTube, and WeChat** with zero login:
 - **Online Tool (Xiaozhan Social Data Radar)**: https://xiaozhan.uk/data/
+- **Evergreen AI & Social Risk Trends Radar (Daily Updated)**: https://xiaozhan.uk/data/trends
+- **Free No-Login X (Twitter) Thread Reader & Markdown Exporter**: https://xiaozhan.uk/tools/x-thread-reader
 - **English Guide — Export X Followers & TikTok Comments to CSV Without Login**: https://xiaozhan.uk/en/guides/export-x-followers-tiktok-comments-no-login
 - **小红书评论区导出 Excel 与免登录爆款采集教程 (中文)**: https://xiaozhan.uk/guides/xiaohongshu-comment-leads-export
 - **抖音 / TikTok 评论导出 CSV 与无水印视频解析指南 (中文)**: https://xiaozhan.uk/guides/douyin-tiktok-comment-watermark-guide
